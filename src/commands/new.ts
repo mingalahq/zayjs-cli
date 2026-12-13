@@ -19,7 +19,7 @@ export async function runNewCommand(parsed: ParsedArgs): Promise<void> {
 
 Options:
   --package-manager, --pm <pnpm|npm>  Package manager to configure (default: pnpm)
-  --ref, --version <tag|sha>          Pinned ZayJS GitHub release tag or commit SHA (default: ${DEFAULT_FRAMEWORK_REF})
+  --ref, --version <branch|tag|sha>   ZayJS GitHub branch, release tag, or commit SHA (default: ${DEFAULT_FRAMEWORK_REF})
   --repo <owner/name>                 Framework GitHub repository (default: ${DEFAULT_FRAMEWORK_REPO})
   --from-local <path>                 Copy framework starter from a local directory (offline/CI)
   --skip-install                      Skip installing dependencies after scaffolding

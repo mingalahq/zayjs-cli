@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 export const DEFAULT_FRAMEWORK_REPO = "mingalahq/zayjs";
-export const DEFAULT_FRAMEWORK_REF = "v0.1.0-beta.1";
+export const DEFAULT_FRAMEWORK_REF = "main";
 
 const STRIPPED_PATHS = [
   ".git",

@@ -53,7 +53,7 @@ zay --version
 ### Quickstart Workflow
 
 ```bash
-# 1. Scaffold a new standalone ZayJS store (pinned to release tag v0.1.0-beta.1)
+# 1. Scaffold a new standalone ZayJS store (from latest main; pass --ref <tag|sha> to pin)
 zay new my-store
 cd my-store
 
@@ -78,7 +78,7 @@ zay dev
 
 | Command | Description |
 |---|---|
-| `zay new <name>` | Create a new ZayJS store from a pinned `mingalahq/zayjs` release tag or commit SHA |
+| `zay new <name>` | Create a new ZayJS store from `mingalahq/zayjs` (defaults to `main`, or pass `--ref <tag\|sha>`) |
 | `zay dev` | Start the ZayJS development server (`@zay/server`) |
 | `zay build` | Build all workspace packages and applications in dependency order |
 | `zay start` | Start the compiled production server (`@zay/server`) |
@@ -90,7 +90,7 @@ Options for `zay new <name>`:
 | Flag | Default | Description |
 |---|---|---|
 | `--package-manager`, `--pm` | `pnpm` | Target package manager (`pnpm` or `npm`) |
-| `--ref`, `--version` | `v0.1.0-beta.1` | Pinned GitHub release tag or commit SHA (never unpinned `main` by default) |
+| `--ref`, `--version` | `main` | Source GitHub branch, release tag, or commit SHA |
 | `--repo` | `mingalahq/zayjs` | Override source GitHub repository |
 | `--from-local <path>` | — | Copy framework starter from a local directory (for offline or CI testing) |
 | `--skip-install` | `false` | Scaffold files without running dependency installation |

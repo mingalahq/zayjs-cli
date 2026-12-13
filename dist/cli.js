@@ -737,7 +737,7 @@ import { cpSync, existsSync as existsSync7, mkdirSync as mkdirSync3, rmSync as r
 import { tmpdir } from "os";
 import { join as join7, resolve as resolve4 } from "path";
 var DEFAULT_FRAMEWORK_REPO = "mingalahq/zayjs";
-var DEFAULT_FRAMEWORK_REF = "v0.1.0-beta.1";
+var DEFAULT_FRAMEWORK_REF = "main";
 var STRIPPED_PATHS = [
   ".git",
   ".github",
@@ -820,7 +820,7 @@ async function runNewCommand(parsed) {
 
 Options:
   --package-manager, --pm <pnpm|npm>  Package manager to configure (default: pnpm)
-  --ref, --version <tag|sha>          Pinned ZayJS GitHub release tag or commit SHA (default: ${DEFAULT_FRAMEWORK_REF})
+  --ref, --version <branch|tag|sha>   ZayJS GitHub branch, release tag, or commit SHA (default: ${DEFAULT_FRAMEWORK_REF})
   --repo <owner/name>                 Framework GitHub repository (default: ${DEFAULT_FRAMEWORK_REPO})
   --from-local <path>                 Copy framework starter from a local directory (offline/CI)
   --skip-install                      Skip installing dependencies after scaffolding
